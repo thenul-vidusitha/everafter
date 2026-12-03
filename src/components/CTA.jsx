@@ -1,0 +1,2 @@
+import React from 'react';import {Link} from 'react-router-dom';import {ArrowUpRight,Heart} from 'lucide-react';import Reveal from './Reveal';
+export default function CTA(){return <Reveal><section className="cta-band"><div className="cta-orbit"> <Heart/></div><span className="eyebrow">YOUR STORY STARTS HERE</span><h2>Let's make your<br/><em>day unforgettable.</em></h2><p>Tell us a little about your celebration. We'll take it from there.</p><Link to="/contact" className="btn btn-light">Start a conversation <ArrowUpRight size={17}/></Link></section></Reveal>}
